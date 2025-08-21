@@ -1,0 +1,17 @@
+<div class="sugestao-wrapper">
+  <div class="sugestao-topico" *ngFor="let sugestaoTopico of sugestaoTopicos">
+    <div class="sugestao-header">
+      <icons-questao *ngIf="sugestaoTopico.icon === 'duvida'"></icons-questao>
+      <icons-curiosidade *ngIf="sugestaoTopico.icon === 'curiosidade'"></icons-curiosidade>
+      <icons-historia *ngIf="sugestaoTopico.icon === 'historia'"></icons-historia>
+
+      <span>{{ sugestaoTopico.title }}</span>
+    </div>
+
+    <ul class="sugestao-lista">
+      <li *ngFor="let questao of sugestaoTopico.questions" (click)="selecionarQuestao(questao)">
+        {{ questao }}
+      </li>
+    </ul>
+  </div>
+</div>

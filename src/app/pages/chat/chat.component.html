@@ -1,0 +1,36 @@
+<main class="chat-wrapper">
+  <header>
+    <button>
+      <icons-arrow-left></icons-arrow-left>
+    </button>
+    <icons-biblioteca class="biblioteca"></icons-biblioteca>
+    <div class="status">
+      <p>BIBLIOTECA</p>
+      <span>• Online</span>
+    </div>
+    <div class="chat-apagar">
+        <button (click)="apagarMensagens()">Perguntar Novamente</button>
+    </div>
+
+  </header>
+
+  <section class="chat-content">
+    <chat-sugestao
+      (questaoSelecionada)="sendNewMessage($event)"
+      *ngIf="messages.length < 1">
+    </chat-sugestao>
+
+    <chat-dialogo [messages]="messages"></chat-dialogo>
+  </section>
+
+  <form [formGroup]="chatForm">
+    <input
+      placeholder="Escreva sua mensagem aqui"
+      type="text"
+      id="name"
+      formControlName="message"/>
+    <button (click)="submit()">
+      <icons-send></icons-send>
+    </button>
+  </form>
+</main>
