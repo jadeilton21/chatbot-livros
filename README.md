@@ -1,27 +1,29 @@
-# ChatbotLivros
+📚 Chatbot da Livraria Virtual
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.3.17.
+Sobre o Projeto
 
-## Development server
+Este projeto é um chatbot interativo para livrarias, desenvolvido para auxiliar os usuários a explorar e conhecer o acervo de livros de forma prática e intuitiva. O chatbot responde dúvidas, fornece informações sobre horários, preços e curiosidades, e torna a experiência do usuário mais envolvente e acessível.
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+O objetivo é criar uma experiência digital moderna para uma livraria, permitindo que os usuários interajam de forma natural, como se estivessem conversando com um atendente virtual.
 
-## Code scaffolding
+Funcionalidades
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+🤖 Assistente Virtual: O chatbot responde perguntas e fornece informações de maneira automática.
 
-## Build
+📖 Categorias de Consulta:
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+Dúvidas: Perguntas sobre horários e preços de entrada.
 
-## Running unit tests
+Curiosidades: Informações sobre livros antigos, quantidade de livros disponíveis e gêneros literários.
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+História: Detalhes sobre a fundação da biblioteca e eventos importantes.
 
-## Running end-to-end tests
+💬 Envio de Mensagens: Permite que o usuário escreva perguntas personalizadas.
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+🟢 Status Online: Indica quando o chatbot está disponível para atendimento.
 
-## Further help
+🔄 Botão “Perguntar Novamente”: Facilita novas consultas sem reiniciar o chat.
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+
+
+![Diagrama](./Front-Livros.png)
